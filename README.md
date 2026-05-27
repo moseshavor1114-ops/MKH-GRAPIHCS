@@ -1,4 +1,4 @@
-Hi, I'm Moses Havor 👋
+Hi, I'm MKH GRAPHICS 👋
 
 Graphic Designer | Photographer | Social Media Manager
 
